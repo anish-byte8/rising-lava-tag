@@ -8,6 +8,11 @@
 4. Save the place (`File > Save` / `Ctrl+S` or `Cmd+S`, or Studio MCP `save_place`) to create a new Roblox cloud version.
 5. Update relevant docs/tasks if needed, verify `git status`, and commit with a clear conventional-commit message and handoff summary.
 
+## Tooling Stack
+
+- **Roblox Studio MCP**: Used to inspect, modify, test, and save the **Rising Lava Tag** cloud place.
+- **Forge MCP**: Used to generate and manage game assets (3D models, textures, images, audio, UI elements) before bringing them into Studio.
+
 ## Testing Expectations
 
 - Whenever a change affects gameplay, run a **local multiplayer test** in Roblox Studio (e.g., 2+ players via **Test > Start Server / Clients**).

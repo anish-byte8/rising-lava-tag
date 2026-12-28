@@ -2,9 +2,11 @@
 
 Short rules for any AI worker contributing to this repository.
 
-## Source of Truth
+## Source of Truth & Tooling
 
 - The **Rising Lava Tag** Roblox cloud place (`placeId: 123127323411195`, `universeId: 10796268603`) is the live gameplay source of truth.
+- **Roblox Studio MCP** is used for Studio inspection, editing, playtesting, and saving.
+- **Forge MCP** is used for creating and managing game assets (3D models, textures, images, audio, UI assets).
 - This project is **cloud-first / Studio-first** and does **not use Rojo**. Do not install, configure, reference, or create Rojo files.
 
 ## Read First

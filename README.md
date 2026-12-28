@@ -12,6 +12,12 @@ A fast-paced multiplayer Roblox parkour-tag game where players traverse emerging
 2. Work directly in Roblox Studio—this project is **cloud-first / Studio-first** and does not use Rojo.
 3. This Git repository tracks documentation, design decisions, task tracking, and optional milestone `.rbxl` backups.
 
+## Tooling Stack
+
+- **Roblox Studio MCP** — inspect, edit, test, and save the **Rising Lava Tag** cloud place directly from AI workers.
+- **Forge MCP** — generate and manage 3D/2D/audio assets for the game.
+- **No Rojo** — keep all gameplay scripts and instances inside Studio.
+
 ## Repository Structure
 
 ```text
