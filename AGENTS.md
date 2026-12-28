@@ -4,8 +4,8 @@ Short rules for any AI worker contributing to this repository.
 
 ## Source of Truth
 
-- `RisingLavaTag.rbxl` at the repository root is the gameplay source of truth.
-- This project is **Studio-first** and does **not use Rojo**. Do not install, configure, reference, or create Rojo files.
+- The **Rising Lava Tag** Roblox cloud place (`placeId: 123127323411195`, `universeId: 10796268603`) is the live gameplay source of truth.
+- This project is **cloud-first / Studio-first** and does **not use Rojo**. Do not install, configure, reference, or create Rojo files.
 
 ## Read First
 
@@ -20,7 +20,7 @@ Before making changes, inspect:
 ## Working Rules
 
 - Keep tasks small, scoped, and atomic.
-- Always save Studio changes to `RisingLavaTag.rbxl` before committing.
+- Always save Studio changes to the **Rising Lava Tag** cloud place (`save_place` or `File > Save` in Studio) before committing updates here.
 - Run appropriate verification (local multiplayer test in Studio for gameplay changes) and never claim a test passed unless you actually ran it.
 - Preserve unrelated existing work; never force-push, hard reset, or rewrite history.
 - Use conventional-commit messages and end every task with the handoff format from `docs/WORKFLOW.md`.

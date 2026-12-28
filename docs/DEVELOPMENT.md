@@ -1,22 +1,21 @@
 # Development Guide
 
-## Studio-First Local Workflow
+## Cloud-First Studio Workflow
 
 1. Check `git status` and recent commits before opening or editing anything.
-2. Open `RisingLavaTag.rbxl` in Roblox Studio.
+2. Open the **Rising Lava Tag** cloud place (`placeId: 123127323411195`) in Roblox Studio.
 3. Make scoped changes directly inside Roblox Studio.
-4. Save the place (`File > Save` / `Ctrl+S` or `Cmd+S`) to `RisingLavaTag.rbxl` before committing.
-5. Verify `git status` and review changed files after work.
-6. Commit with a clear conventional-commit message and handoff summary.
+4. Save the place (`File > Save` / `Ctrl+S` or `Cmd+S`, or Studio MCP `save_place`) to create a new Roblox cloud version.
+5. Update relevant docs/tasks if needed, verify `git status`, and commit with a clear conventional-commit message and handoff summary.
 
 ## Testing Expectations
 
 - Whenever a change affects gameplay, run a **local multiplayer test** in Roblox Studio (e.g., 2+ players via **Test > Start Server / Clients**).
 - Never claim a Studio test passed unless you actually ran it.
 
-## Working with `.rbxl` Diffs
+## Cloud Versioning & Optional `.rbxl` Backups
 
-`RisingLavaTag.rbxl` is a binary Roblox place file, so Git cannot show line-by-line script diffs in normal `git diff` output. Because of this:
-- Keep each commit focused on a single logical change.
-- Write specific commit messages stating which Studio services, objects, or scripts changed.
-- Include the full handoff summary required in [docs/WORKFLOW.md](WORKFLOW.md).
+Because the live place is stored in Roblox Cloud rather than as a committed binary file:
+- Rely on Roblox Studio's built-in **Version History** for place rollbacks.
+- Document every gameplay/Studio change clearly in your commit message and handoff summary (including the saved place version when available).
+- For major milestones, you may optionally export a backup via **File > Save to File As...** as `RisingLavaTag.rbxl` (be mindful of repo visibility before pushing a place file to a public repository).

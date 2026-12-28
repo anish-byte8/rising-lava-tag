@@ -1,6 +1,6 @@
 # Architecture
 
-Rising Lava Tag uses a **Studio-first** architecture with all scripts living inside `RisingLavaTag.rbxl`. There is no Rojo or external source-sync pipeline.
+Rising Lava Tag uses a **cloud-first / Studio-first** architecture with all scripts living inside the **Rising Lava Tag** Roblox cloud place (`placeId: 123127323411195`). There is no Rojo or external source-sync pipeline.
 
 ## Intended Future Studio Services
 

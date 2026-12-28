@@ -4,8 +4,8 @@ Prioritized milestones for Rising Lava Tag. Keep tasks small and check them off 
 
 ## Foundation
 
-- [ ] Export/save blank `RisingLavaTag.rbxl` at the repository root (if not yet saved locally).
-- [ ] Configure GitHub remote (`origin`) and push `main` once `gh` / auth is available.
+- [x] Initialize Git repository, docs, and push `main` to `github.com/anish-byte8/rising-lava-tag`.
+- [x] Standardize workflow on the **Rising Lava Tag** Roblox cloud place (`placeId: 123127323411195`).
 
 ## First Gameplay Milestones
 

@@ -14,7 +14,7 @@ Every worker must:
 
 - Keep tasks small, scoped, and easy to verify.
 - Make atomic commits using conventional-commit style.
-- Always save Studio changes to `RisingLavaTag.rbxl` before committing.
+- Always save Studio changes to the **Rising Lava Tag** cloud place (`save_place` or `File > Save`) before committing doc updates.
 - **Never** force-push, run `git reset --hard`, or rewrite another worker's commits.
 - Preserve unrelated existing work.
 - Do not add Rojo files, configs, or source-sync tooling.
