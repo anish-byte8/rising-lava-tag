@@ -1,0 +1,30 @@
+# Roblox Studio autosaves, backups, and lock files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl.bak
+*.rbxlx.bak
+*.autosave.rbxl
+*.autosave.rbxlx
+RobloxStudioAutoSaves/
+AutoSaves/
+
+# Logs and crash dumps
+*.log
+*.tmp
+logs/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS clutter
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editor local state
+.vscode/
+.idea/
