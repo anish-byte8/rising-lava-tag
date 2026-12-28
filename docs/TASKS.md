@@ -10,7 +10,7 @@ Prioritized milestones for Rising Lava Tag. Keep tasks small and check them off 
 ## First Gameplay Milestones
 
 - [x] **Arena blockout**: Basic vertical shaft/arena bounds, spawn area, and sightlines.
-- [ ] **Lava hazard**: Rising lava part with phase-driven speed and server-authoritative elimination.
+- [x] **Lava hazard**: Rising lava part with phase-driven speed and server-authoritative elimination.
 - [ ] **Simultaneous platform waves**: Central config ModuleScript + wave spawner that creates multiple branching, temporary platforms per wave.
 - [ ] **Tag loop**: Role assignment (runner/chaser), server-authoritative tag validation with cooldown, and round end/reset.
 - [ ] **Movement prototype**: Momentum-focused jump and bunny-hop-inspired air control (explicitly no crouch or slide).
